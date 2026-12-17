@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { useState } from 'react'
 import Image from 'next/image'
+import { tentangContent } from '@/data/tentang'
 
 export default function Footer() {
   const [currentYear] = useState(new Date().getFullYear())
@@ -78,7 +79,7 @@ export default function Footer() {
                 Anda dapat mendukung kegiatan Dhamma dan sosial Vihara melalui dana kebajikan.
               </p>
               <p className="text-sm text-gray-200">
-                BCA – 1793455678 (Yayasan VBDC)
+                BCA – 1793455678 (Yayasan Buddha Dharma Citaviriyo)
               </p>
             </div>
           </div>
@@ -86,8 +87,11 @@ export default function Footer() {
 
         {/* Bagian Copyright */}
         <div className="mt-10 border-t border-gray-700 pt-8 text-center">
-          <p className="text-sm text-gray-300">
-            © {currentYear} Vihara Buddha Dharma Citaviriyo. Semua hak dilindungi.
+          <p className="mx-auto max-w-2xl text-sm leading-relaxed text-gray-300">
+            {tentangContent.legalStatement}
+          </p>
+          <p className="mt-3 text-sm text-gray-300">
+            © {currentYear} Yayasan Buddha Dharma Citaviriyo. Semua hak dilindungi.
           </p>
           <p className="mt-2 text-sm italic text-orange-300">
             Semoga semua makhluk hidup berbahagia.

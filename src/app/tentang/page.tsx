@@ -45,6 +45,7 @@ export default function Tentang() {
             {tentangContent.intro.map((paragraph, index) => (
               <p key={index}>{paragraph}</p>
             ))}
+            <p className="text-sm text-gray-500 sm:text-base">{tentangContent.legalStatement}</p>
           </div>
         </div>
       </section>

@@ -4,6 +4,8 @@ export const tentangContent = {
     'Vihara Buddha Dharma Citaviriyo adalah tempat pembelajaran, praktik, dan pelestarian ajaran Buddha yang autentik. Kami berkomitmen untuk menjadi pusat spiritual yang mendukung pengembangan batin dan kebijaksanaan bagi semua umat.',
     'Dengan mengedepankan nilai-nilai welas asih, kebijaksanaan, dan ketenangan, kami berusaha membantu umat untuk memperdalam pemahaman Dhamma dan menjalani kehidupan yang lebih bermakna sesuai ajaran Buddha.',
   ],
+  legalStatement:
+    'Vihara Buddha Dharma Citaviriyo dikelola oleh Yayasan Buddha Dharma Citaviriyo, badan hukum yang disahkan dengan SK Menkumham No. AHU-06494.50.10.2014',
   mainActivitiesTitle: 'Kegiatan Utama',
   developmentPlansTitle: 'Rencana Pengembangan',
   closingQuote: 'Semoga semua makhluk hidup berbahagia.',
