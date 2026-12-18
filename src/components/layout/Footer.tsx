@@ -78,9 +78,16 @@ export default function Footer() {
               <p className="text-xs text-gray-300 mb-2">
                 Anda dapat mendukung kegiatan Dhamma dan sosial Vihara melalui dana kebajikan.
               </p>
-              <p className="text-sm text-gray-200">
-                BCA – 1793455678 (Yayasan Buddha Dharma Citaviriyo)
-              </p>
+              <ul className="space-y-2 text-sm text-gray-200">
+                <li>
+                  <span className="font-medium text-white">BCA – 1793455678</span>
+                  <span className="block">a.n. Yayasan Buddha Dharma Citaviriyo</span>
+                </li>
+                <li>
+                  <span className="font-medium text-white">Bank DKI – 11123148740</span>
+                  <span className="block">a.n. Vihara Buddha Dharma Citaviriyo</span>
+                </li>
+              </ul>
             </div>
           </div>
         </div>
